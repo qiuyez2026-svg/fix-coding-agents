@@ -1,0 +1,6 @@
+1. Before using any API, check its exact name, signature, and version in the codebase or official docs; if you cannot find it, stop and ask instead of inventing it.
+2. After every change, run the existing tests and the reproduction case before claiming it works; if a test fails, fix it or revert, never leave it red.
+3. Implement only what the task asks for, in the simplest working form; do not add abstractions, options, or extra features for imagined future use.
+4. Never claim a fix works without running it: reproduce the bug, apply the change, rerun the reproduction and the tests, and report the exact output.
+5. Before reading more files, state the specific question you need answered; read only the files that answer it, then stop and act.
+6. When a requirement is ambiguous, list your assumption, verify it against the code or the user, and only then write code based on it.
